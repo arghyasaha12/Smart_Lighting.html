@@ -1,0 +1,101 @@
+06.07 10:12 PM
+Lighting.html
+<html>
+<head>
+<style>
+body{background: black;}
+.outer1,.outer2,.outer3,.outer4{
+position: absolute;
+height: 110px;
+width: 110px;
+border-radius: 11px;
+background: black;
+overflow: hidden;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.outer1{top: 32.35%; left: 31.8%;}
+.outer2{top: 41.15%; left: 16.5%;}
+.outer3{top: 38.45%; left: 50.9%;}
+.outer4{top: 47.35%; left: 34.35%;}
+.inner{
+position: absolute;
+top: 41.15%;
+left: 35.5%;
+height: 90px;
+width: 90px;
+border-radius: 9px;
+transform: rotate(40deg);
+background: black;
+}
+.colour1,.colour2,.colour3,.colour4{
+height: 150px;
+width: 100px;
+animation: spinning 2s linear infinite;
+}
+.colour5{
+height: 150px;
+width: 90px;
+animation: spinning 2s linear infinite;
+}
+.colour1{background: linear-gradient(blue, orange);}
+.colour2{background: linear-gradient(green,yellow);}
+.colour3{background: linear-gradient(cyan, rgb(255,0,255));}
+.colour4{background: linear-gradient(rgb(255,0,127),rgb(255,255,153));}
+.colour5{background: linear-gradient(rgb(0,255,0),rgb(0,153,153));}
+@keyframes spinning {
+0%{transform: rotate(0deg);}
+100%{transform: rotate(360deg);}
+}
+.box1,.box2,.box3,.box4,.box5{
+height: 100px;
+width: 100px;
+border-radius: 10px;
+background: black;
+}
+.box2,.box3,.box4,.box5{
+position: relative;
+}
+.box1{
+position: absolute;
+top: 33%; left: 33%;
+}
+.box2{top: 65px; left: -60px;}
+.box3{bottom: 55px; left: 75px;}
+.box4{bottom: 90px; right: -10px;}
+.box5{
+top: -245px;
+right: -5px;
+transform: rotate(40deg);
+overflow: hidden;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+</style>
+<body>
+<div class = "outer1">
+<div class = "colour1"></div>
+</div>
+<div class = "outer2">
+<div class = "colour2"></div>
+</div>
+<div class = "outer3">
+<div class = "colour3"></div>
+</div>
+<div class = "outer4">
+<div class = "colour4"></div>
+</div>
+<div class = "box1">
+<div class = "box2"></div>
+<div class = "box3"></div>
+<div class = "box4"></div>
+<div class = "box5">
+<div class = "colour5"></div>
+</div>
+</div>
+<div class = "inner"></div>
+</body>
+</html>
+
